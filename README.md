@@ -58,8 +58,8 @@ src/
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/your-username/shoppyglobe.git
-cd shoppyglobe
+git clone https://github.com/Developer200010/ShoppyGlobal.git
+cd ShoppyGlobal
 ```
 
 2. **Install dependencies**
@@ -88,7 +88,3 @@ npm run dev
   [https://dummyjson.com/products](https://dummyjson.com/products)
 
 ---
-
-## 📝 License
-
-This project is open-source and available under the [MIT License](LICENSE).
